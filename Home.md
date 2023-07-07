@@ -1,3 +1,1 @@
 # growtopia.py Wiki
-
-## Resources
